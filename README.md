@@ -5,6 +5,8 @@ Yet another solution for bboxes to be used with the MOSS image model.
 
 Only one node, with combined bbox canvas and prompt. Just plug the elements output into a text encode node to get started!
 
+<img width="889" height="668" alt="image" src="https://github.com/user-attachments/assets/569dd621-ef74-4dd7-9b31-c3769f4de2a7" />
+
 
 ## Features and Controls:
 
